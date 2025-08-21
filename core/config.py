@@ -1,8 +1,3 @@
-"""
-Simplified Enhanced Configuration System
-Clean, organized structure with all features preserved
-"""
-
 import os
 import sys
 import re
