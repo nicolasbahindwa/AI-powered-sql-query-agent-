@@ -1,0 +1,14 @@
+{
+    "dockerfile_lines": [],
+    "graphs": {
+        "orchestrator": "analyst:app"
+    },
+    "env": ".env",
+    "python_version": "3.11",
+    "dependencies": [
+        ".",
+        "requirements.txt"
+    ]
+}
+
+
